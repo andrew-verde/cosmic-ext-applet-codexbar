@@ -1,12 +1,12 @@
 {
-  "ref": "v0.85.0",
-  "commit": "5dd48cab770a326691b25a124d37ffee12c5f7ac",
+  "ref": "v0.87.0",
+  "commit": "edd7b8be10ddb4deb3138c8dd4c443d1b0d88626",
   "files": {
     "Sources/CodexBarCLI/CLIPayloads.swift": "cd4de2461397621ba99f86d1ac532486f9c30c5b",
-    "Sources/CodexBarCLI/CLICostCommand.swift": "610a1dcc9bddb3a365a65b0625ed62a4e64cb6db",
-    "Sources/CodexBarCore/UsageFetcher.swift": "4bc6548b73e295c9a1897c04e5b69834e2212934",
+    "Sources/CodexBarCLI/CLICostCommand.swift": "0d5602f8a0edd090a4428b88d94a822443b99424",
+    "Sources/CodexBarCore/UsageFetcher.swift": "4f8fdc89d5b905d8940614c9b819407e2df50730",
     "Sources/CodexBarCore/CreditsModels.swift": "1ea28789853e59fbfd789a31f0b9ca6b592b24db",
-    "Sources/CodexBarCore/CostUsageModels.swift": "ced16415a595f7e49fa78b12cc5bfeda33b67b7e",
+    "Sources/CodexBarCore/CostUsageModels.swift": "463b5129c1777d1da02c2f1e3ea8021d1d622da2",
     "Sources/CodexBarCore/ProviderDetailSection.swift": "901ce101cddf5950976e2d6982beb4443fee14fb"
   }
 }
