@@ -84,6 +84,7 @@ const PROVIDER_ICONS: &[(&str, &[u8])] = &[
     ("llmman", include_bytes!("../data/icons/providers/llmman.svg")),
     ("llmproxy", include_bytes!("../data/icons/providers/llmproxy.svg")),
     ("longcat", include_bytes!("../data/icons/providers/longcat.svg")),
+    ("lumo", include_bytes!("../data/icons/providers/lumo.svg")),
     ("manus", include_bytes!("../data/icons/providers/manus.svg")),
     ("meshy", include_bytes!("../data/icons/providers/meshy.svg")),
     ("mimo", include_bytes!("../data/icons/providers/mimo.svg")),
